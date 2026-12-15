@@ -1,0 +1,53 @@
+@import './theme/minecraft/tokens.css';
+@import './theme/minecraft/fonts.css';
+@import './theme/minecraft/textures.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html, body {
+    @apply bg-[#141917] text-[#F5F5F5] select-none;
+    font-family: var(--mc-font-pixel);
+    -webkit-font-smoothing: none;
+  }
+
+  /* Pixel Scrollbar */
+  ::-webkit-scrollbar {
+    width: 12px;
+    height: 12px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #141917;
+    border-left: 2px solid #252B29;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #686868;
+    border: 2px solid #141917;
+    box-shadow: inset 2px 2px 0px #9ea4a2, inset -2px -2px 0px #3a3f3d;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #7c8280;
+  }
+}
+
+.mc-dirt-bg {
+  background-color: #805332;
+  background-image: url('/assets/minecraft/textures/dirt.png');
+  background-repeat: repeat;
+  background-size: 32px 32px;
+  image-rendering: pixelated;
+}
+
+.mc-stone-bg {
+  background-color: #252B29;
+  background-image: url('/assets/minecraft/textures/dark_stone.png');
+  background-repeat: repeat;
+  background-size: 32px 32px;
+  image-rendering: pixelated;
+}
+
+.mc-text-shadow {
+  text-shadow: 2px 2px 0px #141917;
+}

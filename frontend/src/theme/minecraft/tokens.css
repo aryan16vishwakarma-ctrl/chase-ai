@@ -1,0 +1,32 @@
+/* =========================================================================
+   CHASE Minecraft Design System — Core Colour & Spacing Tokens
+   ========================================================================= */
+:root {
+  --mc-grass-green: #539C24;
+  --mc-active-green: #328C08;
+  --mc-deep-forest: #193516;
+  --mc-lime-highlight: #92E72C;
+  --mc-stone-grey: #686868;
+  --mc-dark-stone: #252B29;
+  --mc-dirt-brown: #805332;
+  --mc-oak-wood: #B18A50;
+  --mc-diamond-cyan: #00CDE8;
+  --mc-emerald-green: #27C95B;
+  --mc-gold-yellow: #EBC33F;
+  --mc-redstone-red: #D82C26;
+  --mc-obsidian-black: #141917;
+  --mc-inventory-grey: #C6C6C6;
+  --mc-pixel-white: #F5F5F5;
+
+  /* Bevel borders */
+  --mc-bevel-light: #9ea4a2;
+  --mc-bevel-dark: #141917;
+  --mc-bevel-green-light: #92E72C;
+  --mc-bevel-green-dark: #193516;
+  --mc-bevel-wood-light: #d1aa6d;
+  --mc-bevel-wood-dark: #5c3c1e;
+
+  /* Typography scale */
+  --mc-font-pixel: 'Monocraft', 'Nirmala UI', 'Segoe UI', monospace;
+  --mc-font-business: 'Inter', 'Segoe UI', system-ui, sans-serif;
+}

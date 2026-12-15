@@ -1,0 +1,172 @@
+/* =========================================================================
+   CHASE Pixelated Texture Surfaces (Nearest-Neighbour Scaling)
+   ========================================================================= */
+.mc-pixelated {
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+
+.mc-tex-grass-top {
+  background-color: var(--mc-grass-green);
+  background-image: url('/assets/minecraft/textures/grass_top.png');
+  background-repeat: repeat;
+  background-size: 32px 32px;
+  image-rendering: pixelated;
+}
+
+.mc-tex-grass-side {
+  background-color: var(--mc-dirt-brown);
+  background-image: url('/assets/minecraft/textures/grass_side.png');
+  background-repeat: repeat-x;
+  background-size: 32px 32px;
+  image-rendering: pixelated;
+}
+
+.mc-tex-dirt {
+  background-color: var(--mc-dirt-brown);
+  background-image: url('/assets/minecraft/textures/dirt.png');
+  background-repeat: repeat;
+  background-size: 32px 32px;
+  image-rendering: pixelated;
+}
+
+.mc-tex-dark-stone {
+  background-color: var(--mc-dark-stone);
+  background-image: url('/assets/minecraft/textures/dark_stone.png');
+  background-repeat: repeat;
+  background-size: 32px 32px;
+  image-rendering: pixelated;
+}
+
+.mc-tex-cobblestone {
+  background-color: var(--mc-stone-grey);
+  background-image: url('/assets/minecraft/textures/cobblestone.png');
+  background-repeat: repeat;
+  background-size: 32px 32px;
+  image-rendering: pixelated;
+}
+
+.mc-tex-mossy {
+  background-color: #466844;
+  background-image: url('/assets/minecraft/textures/mossy_cobblestone.png');
+  background-repeat: repeat;
+  background-size: 32px 32px;
+  image-rendering: pixelated;
+}
+
+.mc-tex-stone-brick {
+  background-color: var(--mc-stone-grey);
+  background-image: url('/assets/minecraft/textures/stone_brick.png');
+  background-repeat: repeat;
+  background-size: 32px 32px;
+  image-rendering: pixelated;
+}
+
+.mc-tex-oak {
+  background-color: var(--mc-oak-wood);
+  background-image: url('/assets/minecraft/textures/oak_planks.png');
+  background-repeat: repeat;
+  background-size: 32px 32px;
+  image-rendering: pixelated;
+}
+
+.mc-tex-obsidian {
+  background-color: var(--mc-obsidian-black);
+  background-image: url('/assets/minecraft/textures/obsidian.png');
+  background-repeat: repeat;
+  background-size: 32px 32px;
+  image-rendering: pixelated;
+}
+
+.mc-tex-inventory-slot {
+  background-color: #8b8b8b;
+  background-image: url('/assets/minecraft/textures/inventory_slot.png');
+  background-size: 100% 100%;
+  image-rendering: pixelated;
+}
+
+.mc-header-panorama {
+  background-color: #4e94e8;
+  background-image: url('/assets/minecraft/textures/header_panorama.png');
+  background-repeat: repeat-x;
+  background-size: auto 100%;
+  image-rendering: pixelated;
+}
+
+/* Standard Bevel Utilities */
+.mc-border-stone {
+  border: 2px solid #141917;
+  box-shadow:
+    inset 2px 2px 0px #929997,
+    inset -2px -2px 0px #363c3a;
+}
+
+.mc-border-stone-btn {
+  border: 2px solid #141917;
+  box-shadow:
+    inset 2px 2px 0px #9ba2a0,
+    inset -2px -3px 0px #3d4240;
+}
+.mc-border-stone-btn:hover:not(:disabled) {
+  filter: brightness(1.12);
+  box-shadow:
+    inset 2px 2px 0px #c6ccc9,
+    inset -2px -3px 0px #4c5250;
+}
+.mc-border-stone-btn:active:not(:disabled) {
+  transform: translateY(2px);
+  box-shadow:
+    inset 2px 2px 0px #4c5250,
+    inset -1px -1px 0px #9ba2a0;
+}
+
+.mc-border-grass-btn {
+  border: 2px solid #141917;
+  box-shadow:
+    inset 2px 2px 0px #92E72C,
+    inset -2px -3px 0px #193516;
+}
+.mc-border-grass-btn:hover:not(:disabled) {
+  filter: brightness(1.08);
+}
+.mc-border-grass-btn:active:not(:disabled) {
+  transform: translateY(2px);
+  box-shadow:
+    inset 2px 2px 0px #193516,
+    inset -1px -1px 0px #92E72C;
+}
+
+.mc-border-wood {
+  border: 2px solid #141917;
+  box-shadow:
+    inset 2px 2px 0px #d5b276,
+    inset -2px -2px 0px #5c3c1e;
+}
+
+.mc-border-recessed {
+  border: 2px solid #141917;
+  box-shadow:
+    inset 2px 2px 0px #0d100f,
+    inset -2px -2px 0px #48504d;
+}
+
+/* Micro-interaction animations (100-250ms) */
+@keyframes mcReveal {
+  from {
+    opacity: 0;
+    transform: translateY(4px) scale(0.99);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.mc-page-enter {
+  animation: mcReveal 160ms steps(4, end) forwards;
+}
+
+.mc-reduced-motion * {
+  animation-duration: 0.01ms !important;
+  transition-duration: 0.01ms !important;
+}

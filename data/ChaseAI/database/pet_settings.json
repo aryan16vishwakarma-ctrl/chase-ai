@@ -1,0 +1,120 @@
+{
+  "character_config": {
+    "skinTone": "#ffcd94",
+    "eyeColor": "#00CFFF",
+    "hairColor": "#3d2314",
+    "hairStyle": "classic_spiky",
+    "transformation": "base",
+    "shirtColor": "#18181b",
+    "pantsColor": "#18181b",
+    "undershirtColor": "#00CFFF",
+    "sashColor": "#00CFFF",
+    "wristbandColor": "#00CFFF",
+    "shoesColor": "#00CFFF",
+    "glowColor": "#00CFFF",
+    "auraColor": "#00CFFF",
+    "particlesEnabled": false,
+    "hair": {
+      "style": "classic_spiky",
+      "color": "#3d2314",
+      "length": 1,
+      "accessory": "none",
+      "glow": false,
+      "metallic": false,
+      "auraIntensity": 0
+    },
+    "clothing": {
+      "outfit": "hoodie",
+      "primaryColor": "#18181b",
+      "secondaryColor": "#00CFFF",
+      "wristbandColor": "#00CFFF",
+      "sashColor": "#00CFFF",
+      "bootColor": "#00CFFF",
+      "armor": "none",
+      "material": "cloth"
+    },
+    "effects": {
+      "aura": "none",
+      "auraColor": "#00CFFF",
+      "particles": "none",
+      "outlineColor": "#000000",
+      "glowIntensity": 0,
+      "lightning": false,
+      "energyRings": false,
+      "groundShockwaves": false
+    }
+  },
+  "full_config": {
+    "characterType": "voxel",
+    "modelType": "default",
+    "skinPreset": "chase_default",
+    "biome": "plains",
+    "animationSpeed": "normal",
+    "desktopSize": "medium",
+    "desktopPosition": "free",
+    "opacity": 1,
+    "soundEffects": true,
+    "transformation": "base",
+    "body": {
+      "height": 1,
+      "headSize": 1,
+      "bodyWidth": 1,
+      "armLength": 1,
+      "legLength": 1,
+      "skinTone": "#ffcd94",
+      "bodyTexture": "athletic",
+      "muscleDefinition": 1,
+      "shoulderWidth": 1,
+      "armSize": 1,
+      "legSize": 1
+    },
+    "face": {
+      "eyeShape": "pixel",
+      "eyeSize": 1,
+      "eyeColor": "#00CFFF",
+      "eyeGlow": true,
+      "eyeSpacing": 1,
+      "eyebrows": "sharp",
+      "mouthShape": "confident",
+      "expression": "confident"
+    },
+    "hair": {
+      "style": "classic_spiky",
+      "color": "#3d2314",
+      "length": 1,
+      "accessory": "none",
+      "glow": false,
+      "metallic": false,
+      "auraIntensity": 0
+    },
+    "clothing": {
+      "outfit": "hoodie",
+      "primaryColor": "#18181b",
+      "secondaryColor": "#00CFFF",
+      "wristbandColor": "#00CFFF",
+      "sashColor": "#00CFFF",
+      "bootColor": "#00CFFF",
+      "armor": "none",
+      "material": "cloth"
+    },
+    "accessories": {
+      "glasses": "none",
+      "headwear": "none",
+      "headphones": true,
+      "headphonesColor": "#00CFFF",
+      "backpack": false,
+      "watch": false,
+      "scarf": false
+    },
+    "effects": {
+      "aura": "none",
+      "auraColor": "#00CFFF",
+      "particles": "none",
+      "outlineColor": "#000000",
+      "glowIntensity": 0,
+      "lightning": false,
+      "energyRings": false,
+      "groundShockwaves": false
+    }
+  }
+}
